@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>تایپ سریع و دقیق | سفارش و تخمین قیمت</title>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#f4f8ff;--card:#fff;--text:#0b1f44;--mute:#5b6b8c;--blue:#1c5cff;--blue2:#0a3fc4;--soft:#e6eeff;--line:#d5e1fb;--hero1:#1c5cff;--hero2:#0a2a8a;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a1228;--card:#111c3a;--text:#eaf0ff;--mute:#9db0d8;--blue:#5b8cff;--blue2:#7aa2ff;--soft:#172650;--line:#223463;--hero1:#1c4fe0;--hero2:#07163f}}
+:root[data-theme="dark"]{--bg:#0a1228;--card:#111c3a;--text:#eaf0ff;--mute:#9db0d8;--blue:#5b8cff;--blue2:#7aa2ff;--soft:#172650;--line:#223463;--hero1:#1c4fe0;--hero2:#07163f}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--text);font-family:Vazirmatn,Tahoma,sans-serif;line-height:1.9}
+.w{max-width:1040px;margin:auto;padding:0 18px}
+h2{font-size:1.6rem;font-weight:800;margin:0 0 6px}.sub{color:var(--mute);margin:0 0 26px}
+section{padding:46px 0}
+.btn{display:inline-block;background:var(--blue);color:#fff;border:0;border-radius:12px;padding:12px 24px;font:600 1rem Vazirmatn,Tahoma,sans-serif;text-decoration:none;cursor:pointer}
+.btn:hover{background:var(--blue2)}.btn.w2{background:#fff;color:#0a3fc4}.btn.o{background:transparent;color:var(--blue);border:2px solid var(--blue)}
+:focus-visible{outline:3px solid #ffb703;outline-offset:2px}
+nav{display:flex;justify-content:space-between;align-items:center;padding:14px 0;color:#fff}
+nav b{font-size:1.25rem;font-weight:800}nav a{color:#fff;text-decoration:none;margin-inline-start:16px;font-size:.95rem}
+.hero{background:linear-gradient(160deg,var(--hero1),var(--hero2));color:#fff;border-radius:0 0 36px 36px;padding-bottom:54px;position:relative;overflow:hidden}
+.hero:after{content:"";position:absolute;left:-90px;bottom:-110px;width:320px;height:320px;border-radius:50%;background:rgba(255,255,255,.08)}
+.hero h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:800;line-height:1.5;margin:34px 0 10px}
+.hero p{max-width:540px;opacity:.92;margin:0 0 24px}
+.badges{display:flex;gap:10px;flex-wrap:wrap;margin-top:26px}
+.badges span{background:rgba(255,255,255,.15);padding:4px 14px;border-radius:99px;font-size:.9rem}
+.promo{background:#fff;color:#0a3fc4;text-align:center;font-weight:800;padding:10px;margin-top:-1px}
+.grid{display:grid;gap:16px;grid-template-columns:repeat(auto-fit,minmax(210px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:20px}
+.card h3{margin:0 0 4px;font-size:1.05rem}.card .p{color:var(--blue);font-weight:800}
+.card small{color:var(--mute)}
+.paper{background:#fff;border:1px solid var(--line);border-radius:12px;min-height:170px;padding:14px;font-size:.82rem;line-height:1.9;text-align:justify;margin-bottom:12px;position:relative;overflow:hidden;color:#0b1f44}
+.paper i{display:block;height:6px;background:#cfdcfb;border-radius:4px;margin:0 0 9px}
+.paper i.t{height:10px;width:60%;background:#1c5cff;margin:0 auto 14px}
+.paper .f{font-size:1.05rem;text-align:center;direction:ltr;margin:6px 0;color:#0a3fc4}
+.paper .tb{display:grid;grid-template-columns:repeat(3,1fr);gap:4px;margin-top:8px}.paper .tb b{height:14px;background:#e6eeff;border-radius:3px}
+.paper h4{margin:0 0 8px;text-align:center;color:#1c5cff;font-size:.95rem}.paper td{border:1px solid #cfdcfb;padding:3px;text-align:center}.paper table{width:100%;border-collapse:collapse}
+.order{display:grid;gap:20px;grid-template-columns:1.2fr 1fr}
+@media(max-width:760px){.order{grid-template-columns:1fr}nav a.h{display:none}}
+label{display:block;font-weight:600;margin:12px 0 4px;font-size:.95rem}
+input,select,textarea{width:100%;padding:11px 12px;border:1.5px solid var(--line);border-radius:10px;background:var(--bg);color:var(--text);font:inherit}
+.est{background:linear-gradient(160deg,var(--hero1),var(--hero2));color:#fff;border-radius:18px;padding:22px;align-self:start}
+.est .big{font-size:2rem;font-weight:800}.est hr{border:0;border-top:1px solid rgba(255,255,255,.3)}
+.est li{display:flex;justify-content:space-between}.est ul{list-style:none;padding:0;margin:8px 0}
+#rc{display:none;margin-top:22px;border:2px dashed var(--blue);background:var(--card);border-radius:18px;padding:22px}
+#rc.on{display:block}
+#rc table{width:100%;border-collapse:collapse}#rc td{padding:6px 4px;border-bottom:1px solid var(--line)}#rc td:first-child{color:var(--mute);width:38%}
+.alert{background:#fff4cc;color:#4a3800;border-radius:12px;padding:12px 14px;margin:14px 0;font-weight:600}
+.steps{counter-reset:s;display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.steps div{counter-increment:s;background:var(--soft);border-radius:16px;padding:16px 18px}
+.steps div:before{content:counter(s);display:inline-grid;place-items:center;width:30px;height:30px;border-radius:50%;background:var(--blue);color:#fff;font-weight:800;margin-inline-end:8px}
+footer{background:var(--hero2);color:#fff;text-align:center;padding:34px 18px;margin-top:30px}
+footer a{color:#fff}
+.ct{display:flex;gap:12px;flex-wrap:wrap;justify-content:center;margin:14px 0}
+@media(prefers-reduced-motion:no-preference){.hero h1{animation:u .7s ease both}@keyframes u{from{opacity:0;transform:translateY(16px)}}}
+</style>
+</head>
+<body>
+<header class="hero"><div class="w">
+<nav><b>تایپ‌پرو</b><div><a class="h" href="#samples">نمونه کارها</a><a class="h" href="#prices">تعرفه</a><a href="#order">ثبت سفارش</a></div></nav>
+<h1>تایپ سریع، دقیق و تمیز؛ با تحویل به‌موقع</h1>
+<p>پایان‌نامه، مقاله، جزوه، دست‌نویس و فرمول؛ قیمت سفارش‌تان را همین حالا حساب کنید و در چند دقیقه ثبت کنید.</p>
+<a class="btn w2" href="#order">محاسبه قیمت و ثبت سفارش</a>
+<div class="badges"><span>تحویل فوری ممکن است</span><span>غلط‌گیری رایگان</span><span>فرمت‌بندی استاندارد Word</span><span>پاسخ‌گویی ۱۵ تا ۲۱</span></div>
+</div></header>
+<div class="promo">پیشنهاد ویژه: سفارش اول با ۱۰٪ تخفیف؛ هنگام ارسال اسکرین‌شات به ادمین بگویید.</div>
+
+<section id="prices"><div class="w">
+<h2>خدمات و تعرفه</h2><p class="sub">قیمت‌ها برای هر صفحه A4 است و در تخمین زیر محاسبه می‌شود.</p>
+<div class="grid" id="pg"></div>
+</div></section>
+
+<section id="samples" style="background:var(--soft)"><div class="w">
+<h2>نمونه کارها</h2><p class="sub">نمونه‌های واقعی تایپ‌شده؛ متن، جدول، فرمول و دست‌نویس را ببینید.</p>
+<div class="grid">
+<div class="card"><div class="paper"><h4>فصل اول: کلیات پژوهش</h4><b>۱-۱ مقدمه</b><br>امروزه استفاده از فناوری اطلاعات در آموزش، یکی از مهم‌ترین عوامل ارتقای کیفیت یادگیری به شمار می‌رود. هدف این پژوهش بررسی تأثیر آموزش مجازی بر انگیزه و پیشرفت تحصیلی دانشجویان است.<br><b>۱-۲ بیان مسئله</b><br>با گسترش کلاس‌های برخط، پرسش اصلی این است که آیا یادگیری مجازی می‌تواند جایگزین مناسبی برای آموزش حضوری باشد؟</div><h3>پایان‌نامه کارشناسی ارشد</h3><small>نمونه صفحه پایان‌نامه با تیتر، شماره‌گذاری و متن یکدست</small></div>
+<div class="card"><div class="paper"><h4>جدول ۱: مقایسه روش‌های نمونه‌گیری</h4><table><tr style="background:#1c5cff;color:#fff"><td>روش</td><td>دقت</td><td>هزینه</td></tr><tr><td>تصادفی ساده</td><td>بالا</td><td>زیاد</td></tr><tr><td>طبقه‌ای</td><td>بسیار بالا</td><td>متوسط</td></tr><tr><td>خوشه‌ای</td><td>متوسط</td><td>کم</td></tr></table><div style="text-align:center;margin-top:6px;color:#5b6b8c">منبع: یافته‌های پژوهش</div></div><h3>جدول و مقاله علمی</h3><small>نمونه جدول علمی با عنوان، سربرگ و منبع</small></div>
+<div class="card"><div class="paper"><h4>معادلات و فرمول‌ها</h4><div class="f">x = (−b ± √(b² − 4ac)) / 2a</div><div class="f">∫₀¹ x² dx = 1/3</div><div class="f">Σ i = n(n + 1) / 2</div><div class="f">E = mc²</div></div><h3>فرمول و معادلات ریاضی</h3><small>فرمول‌های تایپ‌شده، خوانا و قابل ویرایش در Word</small></div>
+<div class="card"><div class="paper"><div style="transform:rotate(-1.5deg);background:repeating-linear-gradient(#fffbe6,#fffbe6 22px,#e5dcae 23px);padding:6px 8px;color:#2a47a8;font-style:italic;font-family:'Comic Sans MS',cursive">جلسه ی هفته بعد ساعت ۵ تو دفتر مدیر، صورتجلسه رو اماده کنید</div><div style="text-align:center;color:#1c5cff;margin:6px 0">↓ تایپ‌شده</div><div>جلسه هفته آینده ساعت ۱۷ در دفتر مدیر برگزار می‌شود؛ لطفاً صورت‌جلسه را آماده کنید.</div></div><h3>تایپ از روی دست‌نویس</h3><small>از دست‌خط نامرتب به متن مرتب و بدون غلط</small></div>
+</div></div></section>
+
+<section id="order"><div class="w">
+<h2>تخمین قیمت و ثبت سفارش</h2><p class="sub">فرم را پر کنید؛ قیمت زنده محاسبه می‌شود.</p>
+<div class="order">
+<div class="card">
+<label for="nm">نام شما</label><input id="nm" placeholder="مثلا: علی رضایی">
+<label for="sv">نوع تایپ</label><select id="sv"></select>
+<label for="pc">تعداد صفحات (A4)</label><input id="pc" type="number" min="1" value="10" inputmode="numeric">
+<label for="ur">زمان تحویل</label>
+<select id="ur"><option value="1">عادی (۲ تا ۳ روز)</option><option value="1.3">فوری (۲۴ ساعت) +۳۰٪</option><option value="1.6">خیلی فوری (چند ساعت) +۶۰٪</option></select>
+<label><input type="checkbox" id="ed" style="width:auto"> ویرایش و صفحه‌آرایی کامل (+۱۰٪)</label>
+<label for="ds">توضیحات سفارش</label><textarea id="ds" rows="3" placeholder="فونت، قالب دانشگاه، یا هر نکته دیگر"></textarea>
+</div>
+<div class="est"><div>قیمت تقریبی</div><div class="big" id="tot">۰</div><small>تومان</small><hr>
+<ul><li><span>تعرفه هر صفحه</span><span id="e1"></span></li><li><span>تعداد صفحات</span><span id="e2"></span></li><li><span>ضریب زمان</span><span id="e3"></span></li></ul>
+<button class="btn w2" style="width:100%" id="go">ثبت پیش‌فاکتور سفارش</button></div>
+</div>
+
+<div id="rc"><h2>پیش‌فاکتور سفارش</h2>
+<table><tr><td>کد سفارش</td><td id="r0"></td></tr><tr><td>تاریخ</td><td id="r1"></td></tr><tr><td>نام</td><td id="r2"></td></tr><tr><td>خدمت</td><td id="r3"></td></tr><tr><td>صفحات / زمان</td><td id="r4"></td></tr><tr><td>توضیحات</td><td id="r5"></td></tr><tr><td>قیمت تقریبی</td><td id="r6" style="font-weight:800;color:var(--blue)"></td></tr></table>
+<div class="alert">برای نهایی شدن سفارش، از همین صفحه اسکرین‌شات بگیرید و برای ادمین بفرستید تا سفارش شما ثبت شود.</div>
+<div class="ct"><a class="btn" href="https://eitaa.com/mehrsam900" target="_blank" rel="noopener">ارسال در ایتا @mehrsam900</a><a class="btn o" href="tel:09130428830">تماس ۰۹۱۳۰۴۲۸۸۳۰</a></div></div>
+</div></section>
+
+<section style="padding-top:0"><div class="w"><h2>روند ثبت سفارش</h2><p class="sub">فقط سه قدم.</p>
+<div class="steps"><div>قیمت را محاسبه و «ثبت پیش‌فاکتور» را بزنید.</div><div>از صفحه پیش‌فاکتور اسکرین‌شات بگیرید.</div><div>تصویر را در ایتا برای ادمین بفرستید تا سفارش ثبت شود.</div></div></div></section>
+
+<footer><h2 style="margin:0">همین حالا سفارش بدهید</h2>
+<div class="ct"><a class="btn w2" href="tel:09130428830">۰۹۱۳۰۴۲۸۸۳۰</a><a class="btn w2" href="https://eitaa.com/mehrsam900" target="_blank" rel="noopener">ایتا: @mehrsam900</a></div>
+<div>ساعت کاری: هر روز از ۱۵ تا ۲۱</div></footer>
+
+<script>
+var S=[["تایپ فارسی ساده",20000],["تایپ انگلیسی",25000],["تایپ از روی دست‌نویس یا عکس",35000],["تایپ مقاله و پایان‌نامه با قالب",30000],["تایپ فرمول و ریاضی",60000]];
+var $=function(i){return document.getElementById(i)},f=function(n){return Math.round(n).toLocaleString('fa-IR')};
+S.forEach(function(s,i){$('sv').add(new Option(s[0],i));var d=document.createElement('div');d.className='card';d.innerHTML='<h3>'+s[0]+'</h3><div class="p">'+f(s[1])+' تومان</div><small>هر صفحه A4</small>';$('pg').appendChild(d)});
+function calc(){var b=S[$('sv').value][1],n=Math.max(1,+$('pc').value||1),u=+$('ur').value,e=$('ed').checked?1.1:1;
+var t=b*n*u*e;$('tot').textContent=f(t);$('e1').textContent=f(b);$('e2').textContent=f(n);$('e3').textContent='×'+u.toLocaleString('fa-IR');return t}
+['sv','pc','ur','ed'].forEach(function(i){$(i).addEventListener('input',calc)});calc();
+$('go').onclick=function(){var t=calc(),u=$('ur');
+$('r0').textContent='T-'+Math.floor(10000+Math.random()*89999).toLocaleString('fa-IR',{useGrouping:false});
+$('r1').textContent=new Date().toLocaleDateString('fa-IR')+' '+new Date().toLocaleTimeString('fa-IR',{hour:'2-digit',minute:'2-digit'});
+$('r2').textContent=$('nm').value||'—';$('r3').textContent=S[$('sv').value][0]+($('ed').checked?' + ویرایش و صفحه‌آرایی':'');
+$('r4').textContent=f(+$('pc').value||1)+' صفحه / '+u.options[u.selectedIndex].text;$('r5').textContent=$('ds').value||'—';$('r6').textContent=f(t)+' تومان';
+$('rc').classList.add('on');$('rc').scrollIntoView({behavior:'smooth'})};
+</script>
+</body>
+</html>
